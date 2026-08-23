@@ -1,2 +1,3 @@
 # my1st_demo
-this is my first repsitory
+This is my first git Repository.
+Author-Mahnoor Zulfiqar
